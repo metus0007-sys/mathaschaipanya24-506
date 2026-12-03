@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="ui.css">
+</head>
+<body>
+
+    <h1>แบบฟอร์มสมัครสมาชิก</h1>
+    <form action="" method="post">
+        <p><label for="txtname">Username:</label>
+        <input type="text" id="txtname" name="User" placeholder="Enter your username">
+        <label for="Pass">Password:</label>
+        <input type="password" id="Pass" name="Password"placeholder="Enter your password"></p>
+       
+        <p><input type="radio" name="gender" value="male">ชาย
+        <input type="radio" name="gender" value="female">หญิง
+        <input type="radio" name="gender" value="lgbtq">เพศทางเลือก
+        <input type="radio" name="gender" value="nocomment">ไม่ระบุเพศ
+        </p>
+
+        <p><label for="province">จังหวัด:</label>
+            <select name="province" name=province>
+            <option value="bkk">กรุงเทพมหานคร</option>
+            <option value="ntb">นนทบุรี</option>
+            <option value="ptt">ปทุมธานี</option>
+            <option value="other">อื่นๆ</option>
+
+            </select>
+
+        </p>
+
+        <p><label for="hobbies">งานอดิเรก:</label>
+        <input type='checkbox' id='hobby1'
+        name='hobbies' value='exercise'>
+        <label for='hobby1'>เข้ายิม</label>
+
+        <input type='checkbox' id='hobby2'
+        name='hobbies' value='reading'>
+        <label for='hobby2'>อ่านหนังสือ</label>
+
+        <input type='checkbox' id='hobby3'
+        name='hobbies' value='playgame'>
+        <label for='hobby3'>เล่นเกม</label>
+
+        <input type='checkbox' id='hobby4'
+        name='hobbies' value='sport'>
+        <label for='hobby4'>เล่นกีฬา</label>
+
+        
+        </p>
+
+        <p><button type="submit" value="submit">ok</button>
+        <input type="reset" value="reset"></p>
+    </form>
+       
+
+
+
+</body>
+</html>
